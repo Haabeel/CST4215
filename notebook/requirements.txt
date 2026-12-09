@@ -1,0 +1,63 @@
+# Mock ML Hackathon environment (inferred from the roadmap + hackathon PDFs)
+# Setup (PowerShell, from the notebook folder):
+#   python -m venv .venv
+#   .\.venv\Scripts\Activate.ps1
+#   python -m pip install --upgrade pip
+#   pip install -r requirements.txt
+#   python -m ipykernel install --user --name hackathon
+
+# --- Notebook / runtime ---
+jupyterlab
+notebook
+ipykernel
+ipywidgets
+tqdm
+joblib
+
+# --- Core data stack ---
+numpy
+pandas
+scipy
+pyarrow
+openpyxl
+python-dateutil
+
+# --- Statistics, time series (Phase 3, 9) ---
+statsmodels
+
+# --- Classical ML: preprocessing, regression, SVM, trees, clustering, PCA, CV (Phases 2-7) ---
+scikit-learn
+imbalanced-learn
+category_encoders
+
+# --- Boosting / ensembles (Phase 6) ---
+xgboost
+lightgbm
+catboost
+
+# --- Tuning and explainability ---
+optuna
+shap
+
+# --- EDA / visualisation (Phase 2) ---
+matplotlib
+seaborn
+plotly
+missingno
+# ydata-profiling has no Python 3.14 support; installs only on 3.13 or older.
+ydata-profiling; python_version < "3.14"
+setuptools<81  # ydata-profiling needs pkg_resources, removed in newer setuptools
+
+# --- Deep learning: MLP, CNN, RNN/LSTM, autoencoder, attention (Phases 8-10) ---
+torch
+torchvision
+# TensorFlow/Keras has no wheels for Python 3.14 yet; installs only on 3.13 or older.
+tensorflow; python_version < "3.14"
+Pillow
+
+# --- Self-organising maps, reinforcement learning (Phases 10-11) ---
+minisom
+gymnasium
+
+# --- Report writing (Word/PDF submission) ---
+python-docx
