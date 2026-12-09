@@ -131,71 +131,71 @@ These are the standard forms, written from general knowledge rather than your sl
 
 **Min-max normalisation and z-score standardisation**
 
-```latex
+$$
 x' = \frac{x - x_{min}}{x_{max} - x_{min}} \qquad z = \frac{x - \mu}{\sigma}
-```
+$$
 
 **Standard error of the mean**
 
-```latex
+$$
 SE = \frac{s}{\sqrt{n}}
-```
+$$
 
 **Conditional probability and Bayes' theorem** (posterior = likelihood × prior / evidence)
 
-```latex
+$$
 P(A \mid B) = \frac{P(A \cap B)}{P(B)} \qquad P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}
-```
+$$
 
 Independence means P(A ∩ B) = P(A) × P(B).
 
 **Gini impurity and entropy** (p\_i = share of class i in the node)
 
-```latex
+$$
 Gini = 1 - \sum_i p_i^2 \qquad H = -\sum_i p_i \log_2 p_i
-```
+$$
 
 **Ridge vs Lasso loss**
 
-```latex
+$$
 \text{Ridge: } \sum (y - \hat{y})^2 + \lambda \sum w^2 \qquad \text{Lasso: } \sum (y - \hat{y})^2 + \lambda \sum |w|
-```
+$$
 
 **R²**
 
-```latex
+$$
 R^2 = 1 - \frac{SS_{res}}{SS_{tot}}
-```
+$$
 
 **AdaBoost amount of say** (error = total weight of misclassified rows)
 
-```latex
+$$
 \alpha = \tfrac{1}{2} \ln \frac{1 - error}{error}
-```
+$$
 
 **Gradient descent step** (η = learning rate)
 
-```latex
+$$
 w \leftarrow w - \eta \, \frac{\partial L}{\partial w}
-```
+$$
 
 **CNN output size** (input W, filter F, padding P, stride S)
 
-```latex
+$$
 O = \frac{W - F + 2P}{S} + 1
-```
+$$
 
 **Scaled dot-product attention**
 
-```latex
+$$
 \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right) V
-```
+$$
 
 **Q-learning update** (α = learning rate, γ = discount)
 
-```latex
+$$
 Q(s,a) \leftarrow Q(s,a) + \alpha \left[ r + \gamma \max_{a'} Q(s',a') - Q(s,a) \right]
-```
+$$
 
 ## Gaps in the material
 
